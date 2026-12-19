@@ -1,0 +1,66 @@
+--- 向量文本与内容 hash ---
+PASS  embeddingText 含标题
+PASS  embeddingText 含别名（别名是新生常用说法）
+PASS  embeddingText 含分类
+PASS  embeddingText 含正文
+PASS  contentHash 稳定且为 16 位
+PASS  contentHash 随内容变化
+PASS  semanticKey 用分类::文章唯一键
+
+--- 离线构建（mock）---
+PASS  dry-run 不写文件、不调 API
+PASS  缺 API key 且非 dry-run 时明确报错
+[embed] 2/3
+[embed] 3/3
+PASS  首轮构建全量计算 3 篇
+PASS  按 batchSize=2 分 2 批请求
+PASS  请求打到 /v1/embeddings 且带 Bearer 与模型名
+PASS  输出文件结构完整（含 key/hash/vector）
+PASS  输出顺序与文章顺序一致，key 无重复
+PASS  增量：内容未变时全部复用、零 API 调用
+[embed] 2/3
+[embed] 3/3
+PASS  --force 强制全量重算
+[embed] 2/3
+[embed] 3/3
+PASS  模型变更触发全量重算
+[embed] 2/3
+[embed] 3/3
+[embed] 1/1
+PASS  改 1 篇只重算 1 篇
+
+--- 运行时加载与降级 ---
+[embed] 未配置 SILICONFLOW_API_KEY，语义检索关闭（仅字面检索）
+PASS  无 API key 时 loadEmbeddings 返回 false
+PASS  未就绪时 semanticScores 返回 null（不发网络）
+[embed] 已加载 3 条向量（模型 BAAI/bge-m3）
+PASS  配置齐全时加载向量成功
+[embed] 注意：仅 3/99 篇文章有向量，新增文章暂用字面检索，请重跑 build-embeddings.mjs
+[embed] 已加载 3 条向量（模型 BAAI/bge-m3）
+PASS  文章数多于向量数时仍可用（新增文章走字面）
+PASS  query 向量化带 BGE-M3 检索前缀、文档不带
+PASS  余弦相似度计算正确
+[embed] 提问向量化失败，本次退回字面检索： EMBEDDING_API_500: boom
+PASS  向量接口报错时 semanticScores 返回 null
+
+--- 检索与融合 ---
+PASS  无文章时 retrieve 返回空数组
+PASS  字面检索命中正确文章
+PASS  检索结果字段完整（grade/url/四个布尔字段）
+PASS  空语义分与纯字面结果完全一致
+PASS  字面完全无命中时，语义分能把相关资料召回
+PASS  负余弦不加分也不减分
+PASS  语义分可以改变排序（不只是补漏）
+PASS  SEMANTIC_WEIGHT=0 时语义不参与打分
+[embed] 未配置 SILICONFLOW_API_KEY，语义检索关闭（仅字面检索）
+PASS  retrieveHybrid 未就绪时退回字面且不发网络
+
+--- 余弦闸门 ---
+PASS  空语义分不开闸门
+PASS  无 map 不开闸门
+PASS  最高余弦 0.39（地板相似度）不开闸门
+PASS  最高余弦 0.60 开闸门
+PASS  阈值可显式覆盖
+PASS  阈值可由环境变量覆盖
+
+结果：40/40 通过

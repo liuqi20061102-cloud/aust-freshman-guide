@@ -1,0 +1,7 @@
+.env*
+data/
+*.log
+*.sqlite*
+node_modules/
+.daily-quota.json
+.DS_Store

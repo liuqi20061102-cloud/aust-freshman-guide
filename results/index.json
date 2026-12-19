@@ -1,0 +1,21 @@
+{
+  "mode": "offline deterministic mock",
+  "n": 61,
+  "changedPerTrial": 1,
+  "batchSize": 8,
+  "trials": 61,
+  "identicalArticleOutputs": 61,
+  "full": {
+    "batchCalls": 8,
+    "embedded": 61
+  },
+  "incremental": {
+    "batchCalls": 1,
+    "embedded": 1,
+    "reused": 60
+  },
+  "unchanged": {
+    "batchCalls": 0
+  },
+  "realNetworkRequests": 0
+}

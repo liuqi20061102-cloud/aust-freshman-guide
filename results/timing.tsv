@@ -1,0 +1,5 @@
+mode	queries	mean_search_ms	mean_encode_cos_ms	sum_ms
+lexical	100	0.495	0	0.495
+vector	100	0.010	12.143	12.153
+hybrid	100	0.559	12.143	12.702
+gated	100	0.520	12.143	12.663
