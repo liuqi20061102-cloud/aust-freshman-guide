@@ -1,0 +1,333 @@
+{
+  "summary": {
+    "related": 90,
+    "vector": {
+      "hit1": 71,
+      "hit4": 86
+    },
+    "hybrid": {
+      "hit1": 76,
+      "hit4": 86
+    },
+    "firstGained": 7,
+    "firstLost": 2,
+    "top4Gained": 1,
+    "top4Lost": 1
+  },
+  "firstGains": [
+    {
+      "group": "标准",
+      "query": "校园卡的办理流程是什么",
+      "target": "校园卡办理",
+      "vectorRank": 2,
+      "hybridRank": 1,
+      "targetScore": {
+        "title": "校园卡办理",
+        "lexical": 28,
+        "cosine": 0.563864,
+        "weightedSemantic": 33.83184,
+        "total": 61.83184
+      },
+      "vectorFirst": {
+        "title": "行政办事",
+        "lexical": 2,
+        "cosine": 0.571272,
+        "weightedSemantic": 34.27632,
+        "total": 36.27632
+      },
+      "hybridFirst": {
+        "title": "校园卡办理",
+        "lexical": 28,
+        "cosine": 0.563864,
+        "weightedSemantic": 33.83184,
+        "total": 61.83184
+      }
+    },
+    {
+      "group": "标准",
+      "query": "不同学院分别在哪个校区",
+      "target": "院系专业/校区",
+      "vectorRank": 3,
+      "hybridRank": 1,
+      "targetScore": {
+        "title": "院系专业/校区",
+        "lexical": 9.5,
+        "cosine": 0.467151,
+        "weightedSemantic": 28.02906,
+        "total": 37.52906
+      },
+      "vectorFirst": {
+        "title": "快递/打印/外卖",
+        "lexical": 3,
+        "cosine": 0.478822,
+        "weightedSemantic": 28.72932,
+        "total": 31.72932
+      },
+      "hybridFirst": {
+        "title": "院系专业/校区",
+        "lexical": 9.5,
+        "cosine": 0.467151,
+        "weightedSemantic": 28.02906,
+        "total": 37.52906
+      }
+    },
+    {
+      "group": "口语",
+      "query": "我团员关系还在高中咋办",
+      "target": "团组织转接",
+      "vectorRank": 2,
+      "hybridRank": 1,
+      "targetScore": {
+        "title": "团组织转接",
+        "lexical": 4.5,
+        "cosine": 0.490993,
+        "weightedSemantic": 29.45958,
+        "total": 33.95958
+      },
+      "vectorFirst": {
+        "title": "行政办事",
+        "lexical": 0,
+        "cosine": 0.514622,
+        "weightedSemantic": 30.87732,
+        "total": 30.87732
+      },
+      "hybridFirst": {
+        "title": "团组织转接",
+        "lexical": 4.5,
+        "cosine": 0.490993,
+        "weightedSemantic": 29.45958,
+        "total": 33.95958
+      }
+    },
+    {
+      "group": "模糊",
+      "query": "那份纸质档案交到哪",
+      "target": "档案邮寄",
+      "vectorRank": 2,
+      "hybridRank": 1,
+      "targetScore": {
+        "title": "档案邮寄",
+        "lexical": 19.5,
+        "cosine": 0.532829,
+        "weightedSemantic": 31.96974,
+        "total": 51.46974
+      },
+      "vectorFirst": {
+        "title": "行政办事",
+        "lexical": 0,
+        "cosine": 0.556414,
+        "weightedSemantic": 33.38484,
+        "total": 33.38484
+      },
+      "hybridFirst": {
+        "title": "档案邮寄",
+        "lexical": 19.5,
+        "cosine": 0.532829,
+        "weightedSemantic": 31.96974,
+        "total": 51.46974
+      }
+    },
+    {
+      "group": "错字",
+      "query": "宿舍环镜好不好",
+      "target": "宿舍环境",
+      "vectorRank": 2,
+      "hybridRank": 1,
+      "targetScore": {
+        "title": "宿舍环境",
+        "lexical": 19,
+        "cosine": 0.464553,
+        "weightedSemantic": 27.87318,
+        "total": 46.87318
+      },
+      "vectorFirst": {
+        "title": "快递/打印/外卖",
+        "lexical": 1.5,
+        "cosine": 0.466203,
+        "weightedSemantic": 27.97218,
+        "total": 29.47218
+      },
+      "hybridFirst": {
+        "title": "宿舍环境",
+        "lexical": 19,
+        "cosine": 0.464553,
+        "weightedSemantic": 27.87318,
+        "total": 46.87318
+      }
+    },
+    {
+      "group": "错字",
+      "query": "图书官借书怎么办",
+      "target": "图书馆",
+      "vectorRank": null,
+      "hybridRank": 1,
+      "targetScore": {
+        "title": "图书馆",
+        "lexical": 9.5,
+        "cosine": 0.428964,
+        "weightedSemantic": 25.73784,
+        "total": 35.23784
+      },
+      "vectorFirst": {
+        "title": "行政办事",
+        "lexical": 1.5,
+        "cosine": 0.559957,
+        "weightedSemantic": 33.59742,
+        "total": 35.09742
+      },
+      "hybridFirst": {
+        "title": "图书馆",
+        "lexical": 9.5,
+        "cosine": 0.428964,
+        "weightedSemantic": 25.73784,
+        "total": 35.23784
+      }
+    },
+    {
+      "group": "多条件",
+      "query": "大一宿舍能洗澡吗有没有空调",
+      "target": "宿舍环境",
+      "vectorRank": 2,
+      "hybridRank": 1,
+      "targetScore": {
+        "title": "宿舍环境",
+        "lexical": 39,
+        "cosine": 0.527706,
+        "weightedSemantic": 31.66236,
+        "total": 70.66236
+      },
+      "vectorFirst": {
+        "title": "浴室",
+        "lexical": 4.5,
+        "cosine": 0.54232,
+        "weightedSemantic": 32.5392,
+        "total": 37.0392
+      },
+      "hybridFirst": {
+        "title": "宿舍环境",
+        "lexical": 39,
+        "cosine": 0.527706,
+        "weightedSemantic": 31.66236,
+        "total": 70.66236
+      }
+    }
+  ],
+  "firstLosses": [
+    {
+      "group": "口语",
+      "query": "最近焦虑睡不着想找老师聊聊",
+      "target": "心理咨询",
+      "vectorRank": 1,
+      "hybridRank": 2,
+      "targetScore": {
+        "title": "心理咨询",
+        "lexical": 0,
+        "cosine": 0.48841,
+        "weightedSemantic": 29.3046,
+        "total": 29.3046
+      },
+      "vectorFirst": {
+        "title": "心理咨询",
+        "lexical": 0,
+        "cosine": 0.48841,
+        "weightedSemantic": 29.3046,
+        "total": 29.3046
+      },
+      "hybridFirst": {
+        "title": "校园论坛",
+        "lexical": 1.5,
+        "cosine": 0.465923,
+        "weightedSemantic": 27.95538,
+        "total": 29.45538
+      }
+    },
+    {
+      "group": "口语",
+      "query": "在校内发烧了去哪看病",
+      "target": "医院",
+      "vectorRank": 1,
+      "hybridRank": 2,
+      "targetScore": {
+        "title": "医院",
+        "lexical": 1.5,
+        "cosine": 0.494654,
+        "weightedSemantic": 29.67924,
+        "total": 31.17924
+      },
+      "vectorFirst": {
+        "title": "医院",
+        "lexical": 1.5,
+        "cosine": 0.494654,
+        "weightedSemantic": 29.67924,
+        "total": 31.17924
+      },
+      "hybridFirst": {
+        "title": "超市",
+        "lexical": 3,
+        "cosine": 0.472188,
+        "weightedSemantic": 28.33128,
+        "total": 31.33128
+      }
+    }
+  ],
+  "top4Gains": [
+    {
+      "group": "错字",
+      "query": "图书官借书怎么办",
+      "target": "图书馆",
+      "vectorRank": null,
+      "hybridRank": 1,
+      "targetScore": {
+        "title": "图书馆",
+        "lexical": 9.5,
+        "cosine": 0.428964,
+        "weightedSemantic": 25.73784,
+        "total": 35.23784
+      },
+      "vectorFirst": {
+        "title": "行政办事",
+        "lexical": 1.5,
+        "cosine": 0.559957,
+        "weightedSemantic": 33.59742,
+        "total": 35.09742
+      },
+      "hybridFirst": {
+        "title": "图书馆",
+        "lexical": 9.5,
+        "cosine": 0.428964,
+        "weightedSemantic": 25.73784,
+        "total": 35.23784
+      }
+    }
+  ],
+  "top4Losses": [
+    {
+      "group": "口语",
+      "query": "明天第一节上啥课在哪看",
+      "target": "课表安排",
+      "vectorRank": 2,
+      "hybridRank": null,
+      "targetScore": {
+        "title": "课表安排",
+        "lexical": 0,
+        "cosine": 0.457803,
+        "weightedSemantic": 27.46818,
+        "total": 27.46818
+      },
+      "vectorFirst": {
+        "title": "第二课堂",
+        "lexical": 1.5,
+        "cosine": 0.460779,
+        "weightedSemantic": 27.64674,
+        "total": 29.14674
+      },
+      "hybridFirst": {
+        "title": "第二课堂",
+        "lexical": 1.5,
+        "cosine": 0.460779,
+        "weightedSemantic": 27.64674,
+        "total": 29.14674
+      }
+    }
+  ]
+}

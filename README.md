@@ -1,6 +1,6 @@
 # 安徽理工大学新生 AI 助手
 
-**Node.js · BGE-M3 · DeepSeek**　[在线体验](https://aust-freshman-guide.app.workbuddy.host/guide.html?sharecode=OB7IG53AKQ#/chat) · [测试报告](docs/test-report.md) · [逐题结果](results/predictions.tsv) · [核心代码](retrieval.mjs)
+**Node.js · BGE-M3 · DeepSeek**　[在线体验](https://aust-freshman-guide.app.workbuddy.host/guide.html?sharecode=OB7IG53AKQ#/chat) · [测试报告](docs/test-report.md) · [逐题结果](results/predictions.tsv) · [收益与退化复盘](docs/retrieval-review.md) · [核心代码](retrieval.mjs)
 
 新生常用口语提问，手册里却是正式的办事名称。比如“挂科了还能再考一次吗”要找到“补考、缓考、重修等相关”。系统先筛选文章和证据段落，再把资料交给模型，回答附带可核对的来源。个人项目，AI 辅助开发，具体政策请以学校最新通知为准。
 

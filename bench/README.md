@@ -26,3 +26,7 @@ node bench/verify-core.mjs "$CONTENT_FILE" > results/timing.tsv
 ```
 
 CONTENT_FILE 指向原始 content.full.json。PRIVATE_INPUT 应为仓库外尚不存在的文件，包含正文，仅供本地计算。MODEL_DIR 指向上述模型目录。最后一步按题比对四组排名与本地核心检索输出，任何不一致将触发断言。
+
+## 成对变化分析
+
+运行 `node bench/paired-review.mjs` 可从相同问题中提取改善和退化项，连同关键词分、余弦分及融合总分一起输出。[分析报告](../docs/retrieval-review.md) 记录了已知退化案例。
