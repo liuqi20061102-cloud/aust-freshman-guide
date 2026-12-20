@@ -1,6 +1,6 @@
 # 安徽理工大学新生 AI 助手
 
-**Node.js · BGE-M3 · DeepSeek**　[在线体验](https://aust-freshman-guide.app.workbuddy.host/?sharecode=OB7IG53AKQ) · [测试报告](docs/test-report.md) · [逐题结果](results/predictions.tsv) · [核心代码](retrieval.mjs)
+**Node.js · BGE-M3 · DeepSeek**　[在线体验](https://aust-freshman-guide.app.workbuddy.host/guide.html?sharecode=OB7IG53AKQ#/chat) · [测试报告](docs/test-report.md) · [逐题结果](results/predictions.tsv) · [核心代码](retrieval.mjs)
 
 新生常用口语提问，手册里却是正式的办事名称。比如“挂科了还能再考一次吗”要找到“补考、缓考、重修等相关”。系统先筛选文章和证据段落，再把资料交给模型，回答附带可核对的来源。个人项目，AI 辅助开发，具体政策请以学校最新通知为准。
 
@@ -15,7 +15,7 @@
 | 混合 | 76/90 | 86/90 | 10/10 |
 | **混合 + 0.45 阈值** | **76/90** | **86/90** | **2/10** |
 
-单用向量在口语题上多命中 1 道，但在全部有目标文章的题中，混合检索把目标排在首位的次数更多。无关问题也可能有相近向量，因此在最高余弦相似度低于 0.45 时回退到关键词检索。[样本、失败案例与耗时](docs/test-report.md)
+相对纯向量，混合检索在 90 道相关题中的首条命中从 71 道增至 76 道，前四条命中均为 86 道。口语题中单用向量多命中 1 道，融合排序仍有损失。无关问题也可能有相近向量，因此在最高余弦相似度低于 0.45 时回退到关键词检索。[样本、失败案例与耗时](docs/test-report.md)
 
 ## 问答流程
 
